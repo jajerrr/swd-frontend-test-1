@@ -1,0 +1,242 @@
+$primary-orange: #ffa200;
+$primary-green: #6eda78;
+$shape-color: #808080;
+
+.root {
+  min-height: 100vh;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  background: radial-gradient(circle at 0% 0%, $primary-green, $primary-orange);
+  padding: 40px 24px;
+}
+
+.inner {
+  width: 100%;
+  max-width: 1180px;
+  border-radius: 32px;
+  background: transparent;
+  position: relative;
+}
+
+.header {
+  background: transparent;
+  padding: 0 0 12px 0;
+}
+
+.title {
+  color: #ffffff;
+  margin: 0 0 16px 8px;
+}
+
+.content {
+  background: transparent;
+}
+
+.topCard,
+.shapeGroupCard {
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.topCard {
+  padding: 24px;
+  margin-bottom: 28px;
+}
+
+.bottomWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  transition: transform 0.4s ease;
+}
+
+.shapeGridWrapper {
+  margin-top: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.shapeRow {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+
+.shapeCard {
+  width: 200px;
+  height: 90px;
+  background: #ffffff;
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+
+.layoutTop {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.layoutBottom {
+  display: flex;
+  justify-content: flex-end;
+}
+
+
+.shapeGroupCard {
+  padding: 18px 24px;
+}
+
+.row {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.shapeCard {
+  width: 200px;
+  height: 90px;
+  background: #ffffff;
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+
+  &:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.18);
+  }
+}
+
+.shapeGraphic {
+  display: block;
+}
+
+
+.triangleLeft {
+  width: 0;
+  height: 0;
+  border-top: 30px solid transparent;
+  border-bottom: 30px solid transparent;
+  border-right: 60px solid $shape-color;
+}
+
+.triangleUp {
+  width: 0;
+  height: 0;
+  border-left: 40px solid transparent;
+  border-right: 40px solid transparent;
+  border-bottom: 70px solid $shape-color;
+}
+
+.triangleDown {
+  width: 0;
+  height: 0;
+  border-left: 40px solid transparent;
+  border-right: 40px solid transparent;
+  border-top: 70px solid $shape-color;
+}
+
+.triangleRight {
+  width: 0;
+  height: 0;
+  border-top: 30px solid transparent;
+  border-bottom: 30px solid transparent;
+  border-left: 60px solid $shape-color;
+}
+
+.square {
+  width: 60px;
+  height: 60px;
+  background: $shape-color;
+}
+
+.circle {
+  width: 70px;
+  height: 70px;
+  background: $shape-color;
+  border-radius: 999px;
+}
+
+.ellipse {
+  width: 130px;
+  height: 60px;
+  background: $shape-color;
+  border-radius: 999px;
+}
+
+.trapLeft {
+  width: 130px;
+  height: 0;
+  border-bottom: 60px solid $shape-color;
+  border-left: 40px solid transparent;
+  border-right: 0 solid transparent;
+}
+
+.rect {
+  width: 140px;
+  height: 60px;
+  background: $shape-color;
+}
+
+.trapRight {
+  width: 130px;
+  height: 0;
+  border-bottom: 60px solid $shape-color;
+  border-right: 40px solid transparent;
+  border-left: 0 solid transparent;
+}
+
+.controlsRow {
+  margin-top: 24px;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.controlButton {
+  background-color: $primary-green;
+  border-radius: 999px;
+  border: none;
+  color: #ffffff;
+  padding-inline: 20px;
+  font-weight: 500;
+  height: 32px;
+
+  &:hover {
+    background-color: lighten($primary-green, 5%);
+  }
+}
+
+.controlButtonOutline {
+  background-color: transparent;
+  border-radius: 999px;
+  border: 1px solid $primary-green;
+  color: #ffffff;
+  padding-inline: 20px;
+  height: 32px;
+  font-weight: 500;
+
+  &:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+  }
+}
+
+.footer {
+  margin-top: 40px;
+  color: #ffffff;
+  padding-left: 8px;
+  font-size: 18px;
+}
